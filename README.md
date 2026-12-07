@@ -4,6 +4,7 @@
 
 # Rusting Bitmaps
 Rusting Bitmaps is a native Rust port of [Roaring Bitmaps](https://roaringbitmap.org/) based on CRoaring.
+CRoaring's license and attribution are in [NOTICE](NOTICE).
 
 # Differences
 Rusting Bitmaps is a loose port of CRoaring with a few differences
